@@ -3,7 +3,9 @@ A. What did I accomplish yesterday?
 B. What will I do today?
 
 C. What obstacles are impeding my progress?
+
 -------------------------------------------------------------------------------------------------------------------
+
 Thur 12 March 2015:
 
 Malachi Gray:
@@ -13,7 +15,9 @@ A. Yesterday I continued work on integration of Rails Devise authentication with
 B. Today I will work through the planning of how the database tables will interact with each other.  I then plan to set up the models and controllers with testing for both.
 
 C. I continue to be impeded by the inability to fully understand the interaction with Rails Devise and Angular JS.  I believe I have come up with an interim solution (see A).
+
 -------------------------------------------------------------------------------------------------------------------
+
 Wed 11 March 2015:
 
 Malachi Gray:
