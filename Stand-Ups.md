@@ -3,13 +3,23 @@ A. What did I accomplish yesterday?
 B. What will I do today?
 
 C. What obstacles are impeding my progress?
+-------------------------------------------------------------------------------------------------------------------
+Thur 12 March 2015:
 
+Malachi Gray:
+
+A. Yesterday I continued work on integration of Rails Devise authentication with Angular JS.  I worked thru the gem guide on: 'https://github.com/cloudspace/angular_devise'.  As of right now, I believe I have come up with a method to utilize the authentication by going to the static sign in/registration pages.  In addition, I began the rails application with Angular, Angular Route, Underscore and Foundation included.  
+
+B. Today I will work through the planning of how the database tables will interact with each other.  I then plan to set up the models and controllers with testing for both.
+
+C. I continue to be impeded by the inability to fully understand the interaction with Rails Devise and Angular JS.  I believe I have come up with an interim solution (see A).
+-------------------------------------------------------------------------------------------------------------------
 Wed 11 March 2015:
 
 Malachi Gray:
 
-A. Yesterday I worked on figuring out how to integrate Rails Devise authorizations with Angular JS by reading through multiple tutorials.  I worked with Julie on creating the project requirements documents.
+A. Yesterday I worked on figuring out how to integrate Rails Devise authentication with Angular JS by reading through multiple tutorials.  I worked with Julie on creating the project requirements documents.
 
-B. Today I plan on continuing my work on Rails Devise authorizations with Angular JS.  I will work thru the: "https://github.com/cloudspace/angular_devise".  In addition, I intend on starting the Rails app with Angular dependencies.
+B. Today I plan on continuing my work on Rails Devise authentications with Angular JS.  I will work thru the: "https://github.com/cloudspace/angular_devise".  In addition, I intend on starting the Rails app with Angular dependencies.
 
 C. Not fully understanding the interactions between Angular JS and Rails Devise is the biggest impedance to my progress.
