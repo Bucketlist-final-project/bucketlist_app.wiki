@@ -8,6 +8,13 @@ C. What obstacles are impeding my progress?
 
 ##Thur 12 March 2015:
 
+###Julie Johnson:
+A. Yesterday I began setting up the Angular js files with the rails application. I also did research on how to get routes to render into the devise views.
+
+B. Today I plan on finishing up features. Also getting some basic styles laid out. Hopefully we will also get data passed. 
+
+C. Last night my challenge was getting the rails server up, but I will get help with that today.   
+
 ###Malachi Gray:
 
 A. Yesterday I continued work on integration of Rails Devise authentication with Angular JS.  I worked thru the gem guide on: 'https://github.com/cloudspace/angular_devise'.  As of right now, I believe I have come up with a method to utilize the authentication by going to the static sign in/registration pages.  In addition, I began the rails application with Angular, Angular Route, Underscore and Foundation included.  
