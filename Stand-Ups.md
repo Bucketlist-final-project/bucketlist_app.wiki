@@ -6,9 +6,9 @@ C. What obstacles are impeding my progress?
 
 -------------------------------------------------------------------------------------------------------------------
 
-Thur 12 March 2015:
+##Thur 12 March 2015:
 
-Malachi Gray:
+###Malachi Gray:
 
 A. Yesterday I continued work on integration of Rails Devise authentication with Angular JS.  I worked thru the gem guide on: 'https://github.com/cloudspace/angular_devise'.  As of right now, I believe I have come up with a method to utilize the authentication by going to the static sign in/registration pages.  In addition, I began the rails application with Angular, Angular Route, Underscore and Foundation included.  
 
@@ -18,9 +18,9 @@ C. I continue to be impeded by the inability to fully understand the interaction
 
 -------------------------------------------------------------------------------------------------------------------
 
-Wed 11 March 2015:
+##Wed 11 March 2015:
 
-Malachi Gray:
+###Malachi Gray:
 
 A. Yesterday I worked on figuring out how to integrate Rails Devise authentication with Angular JS by reading through multiple tutorials.  I worked with Julie on creating the project requirements documents.
 
