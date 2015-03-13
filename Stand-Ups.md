@@ -19,9 +19,9 @@ C.
 
 A. Yesterday I set up models and controllers with testing for the bucket list items and interests.  In addition, I set up the paperclip image and AWS S3 uploads for image uploads.  In addition, I worked with Julie in figuring out rails pipeline issues in order to correctly display the angular files correctly.
 
-B. Today I plan to create the join tables required for the project.  In addition, I plan to 
+B. Today I plan to create the join tables required for the application.  In addition, I plan to begin reading up on google maps api integration.  Hopefully this afternoon, I will be able to further integrate the angular module with the rails app.
 
-C.
+C. Currently, the main obstacles I am running into are figuring out the integration of the rails application with angular.  Julie and I have decided to separate the two applications for the sake of working on design.  This weekend we plan to continue working on integration after a good piece of the design has been completed.
 
 -------------------------------------------------------------------------------------------------------------------
 
