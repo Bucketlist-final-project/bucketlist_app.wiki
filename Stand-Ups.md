@@ -5,6 +5,25 @@ B. What will I do today?
 C. What obstacles are impeding my progress?
 
 -------------------------------------------------------------------------------------------------------------------
+##Fri 13 March 2015:
+
+###Julie Johnson:
+
+A.
+
+B.
+
+C.
+
+###Malachi Gray:
+
+A. Yesterday I set up models and controllers with testing for the bucket list items and interests.  In addition, I set up the paperclip image and AWS S3 uploads for image uploads.  In addition, I worked with Julie in figuring out rails pipeline issues in order to correctly display the angular files correctly.
+
+B. Today I plan to create the join tables required for the project.  In addition, I plan to 
+
+C.
+
+-------------------------------------------------------------------------------------------------------------------
 
 ##Thur 12 March 2015:
 
