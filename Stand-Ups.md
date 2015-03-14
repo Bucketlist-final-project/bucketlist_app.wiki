@@ -19,7 +19,7 @@ C.
 
 A. Yesterday I worked on the following: I added join tables for user_bucket_list_item and user_interest.  Verified they were set up correctly. I spent some time reviewing the google maps API.  I created rake tasks to seed random data for testing purposes.   
 
-B. Today, I plan to work on implementation of filters for when a user selects an interest, the controller will return bucket list items that correspond to only those interests.  In addition I plan to do some more reading on google maps.  In addition, I need to make an update to the bucket list item table with adding the street address.
+B. Today, I plan to work on implementation of filters for when a user selects an interest, the controller will return bucket list items that correspond to only those interests.  I want to verify page loads correctly on heroku.  In addition I plan to do some more reading on google maps as well as make an update to the bucket list item table with adding the street address.
 
 C. We continue to struggle with integration of rails with angular.  Our hope is there will be an angular module today to integrate within the rails structure.  From there, the CSS and other items should not be much of an issue.
 
