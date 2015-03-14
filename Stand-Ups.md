@@ -9,11 +9,11 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
-A.
+A. Yesterday I worked on my separate angular app getting all the views/modules/routing working.
 
-B.
+B. Today I plan on finishing up my separate angular app. Me and Malachi will hopefully be able to integrate the two this weekend. 
 
-C.
+C. Integration. 
 
 ###Malachi Gray:
 
@@ -28,11 +28,11 @@ C. We continue to struggle with integration of rails with angular.  Our hope is 
 
 ###Julie Johnson:
 
-A.
+A.Yesterday I worked on setting up angular views/routing. Worked with Malachi on figuring out rails asset pipeline. 
 
-B.
+B.Today I plan on researching more on integrating angular with rails. Also look further into how partials work with angular. I made a separate App to work with angular. 
 
-C.
+C.Main issues have been integration. 
 
 ###Malachi Gray:
 
