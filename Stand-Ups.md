@@ -9,11 +9,11 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
-A. 
+A. yesterday I finished the separate angular app I had been working on.  
 
-B. 
+B. Today I plan on putting more functionality into the app along with styling. I added keywords for the data to be pass through. I plan on doing research/tutorials on Bourbon and researching google maps api. 
 
-C.  
+C. Integration. 
 
 ###Malachi Gray:
 
