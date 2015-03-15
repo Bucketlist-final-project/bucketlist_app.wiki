@@ -5,6 +5,25 @@ B. What will I do today?
 C. What obstacles are impeding my progress?
 
 -------------------------------------------------------------------------------------------------------------------
+##Sun 15 March 2015:
+
+###Julie Johnson:
+
+A. 
+
+B. 
+
+C.  
+
+###Malachi Gray:
+
+A. Yesterday I accomplished the following: I added the street address to the bucket_list_item model. I deployed the project to Heroku and worked on an issue with the mysql dev/test database vs. postgresql development db.  PG does not like that mysql changes booleans to a 1 / 0.  I did some reading/practice on implementation of Google Maps JavaScript API v3.  I spent some time reviewing how to best incorporate the filter for user selection of interests and then showing items on the next page.  I also found Google Places API and believe that could be a great source of information for the project.  I will come back to Google Places API in the near future.
+
+B. Today I will continue to review the Google Maps JS API.  I will work on integrating the client side module Julie created.
+
+C. The integration of the 2 modules still continues to be the biggest impediment to our progress.  We lost a considerable amount of time due to beginning the project inside rails and not foreseeing the effort required to complete the integration.
+
+-------------------------------------------------------------------------------------------------------------------
 ##Sat 14 March 2015:
 
 ###Julie Johnson:
@@ -19,7 +38,7 @@ C. Integration.
 
 A. Yesterday I worked on the following: I added join tables for user_bucket_list_item and user_interest.  Verified they were set up correctly. I spent some time reviewing the google maps API.  I created rake tasks to seed random data for testing purposes.   
 
-B. Today, I plan to work on implementation of filters for when a user selects an interest, the controller will return bucket list items that correspond to only those interests.  I want to verify page loads correctly on heroku.  In addition I plan to do some more reading on google maps as well as make an update to the bucket list item table with adding the street address.
+B. Today, I plan to work on implementation of filters for when a user selects an interest, the controller will return bucket list items that correspond to only those interests.  I plan to verify page loads correctly on heroku.  In addition I plan to do some more reading on google maps as well as make an update to the bucket list item table with adding the street address.
 
 C. We continue to struggle with integration of rails with angular.  Our hope is there will be an angular module today to integrate within the rails structure.  From there, the CSS and other items should not be much of an issue.
 
