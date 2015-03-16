@@ -10,11 +10,11 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
-A. 
+A. Yesterday I watch tutorials on api maps and tried to get that into our app. I also did research on Bourbon to see if thats something we could incorporate into our app. 
 
-B. 
+B. Today I plan on styling the app and helping Malachi integrate the rest of our app. 
 
-C. 
+C. Time. 
 
 ###Malachi Gray:
 
