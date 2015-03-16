@@ -18,11 +18,11 @@ C. Time.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I was able to successfully integrate pieces of Julie's angular app into the rails project.  I finally have data rendering on the interests page including interest titles and images.  In addition, I spent some time reviewing geocoding for Google maps API.
 
-B.
+B. Today I plan to continue integrating the angular app into rails.  I am working on turning on the endpoints for all data to render.  If possible, I will attempt to tie in authorization tokens.
 
-C. 
+C. Again, working thru the integration has been the biggest impediment to progress.  Having data rendering on the page hopefully will be the catalyst needed to continue pushing towards full integration.
 
 -------------------------------------------------------------------------------------------------------------------
 ##Sun 15 March 2015:
