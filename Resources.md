@@ -9,3 +9,5 @@ User.where(id: [1,2,3]).map(&:projects).flatten
 https://quickleft.com/blog/keeping-your-json-response-lean-in-rails/
 
 https://github.com/tiy-q1-ror-chs-2015/Week7/blob/master/spooning/server/app/controllers/application_controller.rb#L9-L11
+
+http://aws.amazon.com/articles/1434
