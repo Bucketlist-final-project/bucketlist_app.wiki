@@ -10,7 +10,7 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
-A. 
+A.
 
 B.  
 
@@ -18,11 +18,11 @@ C.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I worked on having client side data correctly post to the server for users to add bucket list items to their bucket list.
 
-B.
+B. Today I plan to work on finishing the users ability to add bucket list items to their bucket and have that data persist on the server.
 
-C. 
+C. Integration between rails and angular continues to be the main impediment.  After figuring out how to have the data persist, things should start working better.
 
 -------------------------------------------------------------------------------------------------------------------
 
@@ -38,11 +38,11 @@ C.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday, I worked on verifying the json data was being correctly rendered to the server.
 
-B.
+B. Today I plan to work on incorporating authorizations throughout the project.
 
-C. 
+C. Server and angular integration continue to cause impediments.
 
 -------------------------------------------------------------------------------------------------------------------
 
