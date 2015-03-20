@@ -10,11 +10,11 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
-A. 
+A. yesterday I finished up writing the angular code for comments. made a separate app for testing.
 
-B.  
+B. Today I plan on integrating in the comments. I also want to start working on setting up the crud for the comments.
 
-C. 
+C. integration is still an issue. 
 
 ###Malachi Gray:
 
@@ -30,11 +30,11 @@ C. Integration continues to be the biggest impediment.  Understanding how the se
 
 ###Julie Johnson:
 
-A.
+A. yesterday I worked on getting the the angular set up for users to add list item to their bucket(basket).
 
-B.  
+B.  Today I plan on working on comments feature of the detail bucket list.
 
-C.  
+C.  integration still continues to be an issue. 
 
 ###Malachi Gray:
 
