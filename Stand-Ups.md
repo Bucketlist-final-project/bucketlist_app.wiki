@@ -6,23 +6,23 @@ C. What obstacles are impeding my progress?
 
 --------------------------------------------------------------------------------------------------------------------
 
-##Wed 18 March 2015:
+##Thur 19 March 2015:
 
 ###Julie Johnson:
 
-A.
+A. 
 
 B.  
 
-C.  
+C. 
 
 ###Malachi Gray:
 
-A. Yesterday I worked on having client side data correctly post to the server for users to add bucket list items to their bucket list.
+A. Yesterday I finished the integration/server persist for user add bucket list item function from the bucket list items detail page.  I also worked on the save for users bucket list items from the bucket list items index page.
 
-B. Today I plan to work on finishing the users ability to add bucket list items to their bucket and have that data persist on the server.
+B. I plan to complete the save function for a users new bucket list item from the bucket list index page.  I also plan to do work on cleaning up the rails controllers.  I also plan on figuring out how to restrict image upload size from the rails server.
 
-C. Integration between rails and angular continues to be the main impediment.  After figuring out how to have the data persist, things should start working better.
+C. Integration continues to be the biggest impediment.  Understanding how the server expects data to be sent from the server continues to be a struggle.
 
 --------------------------------------------------------------------------------------------------------------------
 
