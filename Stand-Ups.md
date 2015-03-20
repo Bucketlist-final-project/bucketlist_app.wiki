@@ -24,6 +24,26 @@ B. Today I plan to work on finishing the users ability to add bucket list items 
 
 C. Integration between rails and angular continues to be the main impediment.  After figuring out how to have the data persist, things should start working better.
 
+--------------------------------------------------------------------------------------------------------------------
+
+##Wed 18 March 2015:
+
+###Julie Johnson:
+
+A.
+
+B.  
+
+C.  
+
+###Malachi Gray:
+
+A. Yesterday I worked on having client side data correctly post to the server for users to add bucket list items to their bucket list.
+
+B. Today I plan to work on finishing the users ability to add bucket list items to their bucket and have that data persist on the server.
+
+C. Integration between rails and angular continues to be the main impediment.  After figuring out how to have the data persist, things should start working better.
+
 -------------------------------------------------------------------------------------------------------------------
 
 ##Tue 17 March 2015:
