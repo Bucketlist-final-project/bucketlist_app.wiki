@@ -10,6 +10,26 @@ C. What obstacles are impeding my progress?
 
 ###Julie Johnson:
 
+A. 
+
+B. 
+
+C. 
+
+###Malachi Gray:
+
+A. 
+
+B. 
+
+C. 
+
+--------------------------------------------------------------------------------------------------------------------
+
+##Thur 19 March 2015:
+
+###Julie Johnson:
+
 A. yesterday I finished up writing the angular code for comments. made a separate app for testing.
 
 B. Today I plan on integrating in the comments. I also want to start working on setting up the crud for the comments.
