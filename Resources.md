@@ -15,3 +15,5 @@ http://aws.amazon.com/articles/1434
 Restricting upload size Rails: https://github.com/carrierwaveuploader/carrierwave/wiki/How-to:-Validate-attachment-file-size
 
 http://blog.joefallon.net/2013/10/install-mysql-on-mac-osx-using-homebrew/
+
+http://www.findlatitudeandlongitude.com/batch-geocode/#.VQxxjhDF_uW
