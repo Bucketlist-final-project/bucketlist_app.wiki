@@ -18,11 +18,11 @@ C.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I was able to clean up all the error messages in the JS console except one from AWS S3 (I will try to root cause after MVP).  In addition, I set up the relationships needed to set an item as completed as well as integrated the select complete on the angular side.  Still need to fix the issue where you click complete but have to refresh to see completed.
 
-B. 
+B. Today I plan to work on finishing the CRUD for the comments on the angular side.
 
-C.  
+C.  Integration continues to be a stumbling block; however, I am starting to see trends and am able to work my way through many of the issues.
 
 --------------------------------------------------------------------------------------------------------------------
 
