@@ -1,5 +1,10 @@
 ###Front End:
 
+http://angular-ui.github.io/angular-google-maps/#!/api
+
+https://developers.google.com/maps/documentation/javascript/reference#MarkerOptions
+
+
 ###Back End:
 
 http://www.cheynewallace.com/uploading-to-s3-with-angularjs/
