@@ -6,7 +6,7 @@ C. What obstacles are impeding my progress?
 
 --------------------------------------------------------------------------------------------------------------------
 
-##Thur 19 March 2015:
+##Fri 20 March 2015:
 
 ###Julie Johnson:
 
@@ -18,11 +18,11 @@ C.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I completed the save function for a user to add a new item to their bucket list form the bucket list items index page.  I also fixed the params on the server side to correctly serve and receive json for comments.
 
-B. 
+B. Today I plan to finishing cleaning up the server error messages.  I also plan to build the relationships for the bucket list item completed.  I hope to work on the angular front end as well to save/show completed items when clicked.  
 
-C. 
+C. The main impediment continues to be integration.  
 
 --------------------------------------------------------------------------------------------------------------------
 
