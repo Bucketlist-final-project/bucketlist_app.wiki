@@ -3,7 +3,7 @@
 
 *fix promise on edit items
 
-*fix when create a comment able to immediately edit
+~~*fix when create a comment able to immediately edit~~
 
 *able to remove items from bucket
 
@@ -15,7 +15,7 @@
 
 *delete function to remove item from users bucket list
 
-*CRUD for bucket list items
+*angular CRUD for bucket list items
 
 *highlight when a bucket list item is already selected
 
@@ -23,4 +23,4 @@
 
 *user name comes up after submitting comment.
 
-fix when add item from detail page.  users page does not show without refresh.
+*fix when add item from detail page.  users page does not show without refresh.
