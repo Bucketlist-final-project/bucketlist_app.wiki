@@ -20,3 +20,5 @@
 *highlight when a bucket list item is already selected
 
 *Authorizations
+
+*user name comes up after submitting comment.
