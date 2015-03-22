@@ -22,3 +22,5 @@
 *Authorizations
 
 *user name comes up after submitting comment.
+
+fix when add item from detail page.  users page does not show without refresh.
