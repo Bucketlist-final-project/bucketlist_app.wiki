@@ -13,7 +13,7 @@
 
 *completed item to show when clicked
 
-*move completed item under user instead of BLI.
+*need to figure out how to find if a user has completed a certain item.  iterate over the item_completes object and find a completed user id that matches.
 
 *delete function to remove item from users bucket list
 
