@@ -7,7 +7,7 @@
 
 *show user name when add new comment
 
-*able to remove items from bucket
+~~*able to remove items from bucket~~
 
 *fix server errors when click item completed
 
