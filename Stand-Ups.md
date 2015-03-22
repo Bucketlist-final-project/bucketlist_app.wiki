@@ -18,11 +18,11 @@ C.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I was able to finish the CRUD for the user comments against bucket list items.  I would like to figure out how to add the user name immediately when the add button is selected; however, the comment is immediately added.
 
-B. 
+B. Today I plan to work on items contained in the 'To Finish 21 March 2015' wiki.  I plan to focus on the method to remove items from the users bucket list and fixing the mark item complete which currently only looks in the first object of the array but should look through all objects.
 
-C.  
+C.  As of today, figuring out how to correctly iterate over the completed items is my main obstacle.  Otherwise, integration is starting to click and things are progressing at an accelerated pace.
 
 --------------------------------------------------------------------------------------------------------------------
 
