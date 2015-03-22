@@ -4,6 +4,8 @@ http://angular-ui.github.io/angular-google-maps/#!/api
 
 https://developers.google.com/maps/documentation/javascript/reference#MarkerOptions
 
+https://scotch.io/tutorials/angularjs-form-validation
+
 
 ###Back End:
 
