@@ -11,6 +11,8 @@
 
 *completed item to show when clicked
 
+*move completed item under user instead of BLI.
+
 *delete function to remove item from users bucket list
 
 *CRUD for bucket list items
