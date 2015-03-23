@@ -21,4 +21,4 @@
 
 *Authorizations
 
-*fix when add item from detail page.  users page does not show without refresh.
+~~*fix when add item from detail page.  users page does not show without refresh.~~
