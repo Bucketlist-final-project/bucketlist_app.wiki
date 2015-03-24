@@ -3,6 +3,7 @@ A. What did I accomplish yesterday?
 B. What will I do today?
 
 C. What obstacles are impeding my progress?
+
 --------------------------------------------------------------------------------------------------------------------
 
 ##Mon 23 March 2015:
