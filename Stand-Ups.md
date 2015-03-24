@@ -16,11 +16,11 @@ C. TIME.
 
 ###Malachi Gray:
 
-A.
+A. yesterday, I was able to come up with an interim solution for displaying user items completed.
 
-B.
+B.  Today I plan to deploy to Heroku and do some code cleanup.  In addition, I plan to work with Julie to get AWS S3 uploads connected to the bucket list item upload.
 
-C.
+C. working thru cleaning up the project will be a major hurdle but no real impediments noted.
 
 
 ##Mon 23 March 2015:
@@ -35,11 +35,11 @@ C. time is my biggest obstacle at this point.
 
 ###Malachi Gray:
 
-A. 
+A. Yesterday I finished working on the remove items from the users bucket list.  In addition, I spent a majority of the day trying to figure out how to display completed bucket list items.
 
-B.
+B. Today I plan to figure out a solution to bucket list items completed.
 
-C.  
+C.  time is the biggest impediment.
 
 --------------------------------------------------------------------------------------------------------------------
 
