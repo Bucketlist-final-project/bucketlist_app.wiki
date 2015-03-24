@@ -16,7 +16,7 @@ C. TIME.
 
 ###Malachi Gray:
 
-A. yesterday, I was able to come up with an interim solution for displaying user items completed.
+A. Yesterday, I was able to come up with an interim solution for displaying user items completed.  In addition, I added some real data for the site.
 
 B.  Today I plan to deploy to Heroku and do some code cleanup.  In addition, I plan to work with Julie to get AWS S3 uploads connected to the bucket list item upload.
 
