@@ -10,7 +10,7 @@ C. What obstacles are impeding my progress?
 
 A.yesterday I worked on getting the modal feature for adding a new bucket list item.
 
-B. Today I plan on finishing the modal feature as well as doing all the styling. We also have to fill out our form and get ready for friday's presentation.
+B. Today I plan on finishing the modal feature as well as doing all the styling. I am also going to finish the crud for the user/add new items function. We also have to fill out our form and get ready for friday's presentation.
 
 C. TIME. 
 
