@@ -5,16 +5,33 @@ B. What will I do today?
 C. What obstacles are impeding my progress?
 
 --------------------------------------------------------------------------------------------------------------------
+##Tue 24 March 2015:
+###Julie Johnson:
+
+A.yesterday I worked on getting the modal feature for adding a new bucket list item.
+
+B. Today I plan on finishing the modal feature as well as doing all the styling. We also have to fill out our form and get ready for friday's presentation.
+
+C. TIME. 
+
+###Malachi Gray:
+
+A.
+
+B.
+
+C.
+
 
 ##Mon 23 March 2015:
 
 ###Julie Johnson:
 
-A. 
+A. Yesterday I finished making the site responsive as well as some light styling using sass/css. 
 
-B. 
+B. Today I plan on getting the crud working for the user to add new bucket items.
 
-C. 
+C. time is my biggest obstacle at this point. 
 
 ###Malachi Gray:
 
@@ -30,11 +47,11 @@ C.
 
 ###Julie Johnson:
 
-A. 
+A. yesterday I was able to get the google maps marker to show up on each page working with the backend data. I also spent most of the night trying to get the completed items to render and also the delete function.
 
-B. 
+B. Today I plan on making the site responsive and do some styling. 
 
-C. 
+C. my obstacles were figuring out how to get the delete function to work and also the completed items.
 
 ###Malachi Gray:
 
@@ -50,11 +67,11 @@ C.  As of today, figuring out how to correctly iterate over the completed items 
 
 ###Julie Johnson:
 
-A. 
+A. yesterday I worked on getting the google maps to render on the page.
 
-B. 
+B. Today I plan on working on angular google maps and getting that to display a coordinate for the address of each bucket list item. 
 
-C. 
+C. integration, but Malachi has really stepped up and has found ways around our issues with that.
 
 ###Malachi Gray:
 
