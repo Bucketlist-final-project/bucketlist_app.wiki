@@ -5,20 +5,20 @@
 
 ~~*fix when create a comment able to immediately edit~~
 
-*show user name when add new comment
+~~*show user name when add new comment~~
 
 ~~*able to remove items from bucket~~
 
 *fix server errors when click item completed
 
-*completed item to show when clicked
+~~*completed item to show when clicked~~
 
-*need to figure out how to find if a user has completed a certain item.  iterate over the item_completes object and find a completed user id that matches.
+~~*need to figure out how to find if a user has completed a certain item.  iterate over the item_completes object and find a completed user id that matches.~~
 
-*angular CRUD for bucket list items
+~~*angular CRUD for bucket list items~~
 
 *highlight when a bucket list item is already selected
 
-*Authorizations
+~~*Authorizations~~
 
 ~~*fix when add item from detail page.  users page does not show without refresh.~~
